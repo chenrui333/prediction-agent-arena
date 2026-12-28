@@ -15,14 +15,14 @@
     "react-dom": "^19.2.5"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
-    "@types/react": "19.3.3",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.3",
     "typescript": "5.9.3"
   },
   "overrides": {
-    "postcss": "8.5.34"
+    "postcss": "8.5.35"
   }
 }
